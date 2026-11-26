@@ -2,7 +2,7 @@
 
 API de uma plataforma de campeonatos de Counter-Strike com partidas simuladas, construída com Java e Spring Boot.
 
-> 🚧 Projeto em desenvolvimento. As regras de negócio e a modelagem do banco estão concluídas, e a implementação da API está começando.
+> ⏸️ Projeto pausado em nov/2026 para focar em automação com IA e dados. As regras de negócio e a modelagem do banco estão concluídas, e a implementação da API ficou para depois.
 
 ## 🎯 Sobre o projeto
 
@@ -32,12 +32,12 @@ O que está planejado:
 
 **Testes**
 - Testcontainers
-- JUnit 5 e Mockito (em breve)
+- JUnit 5 e Mockito (planejado)
 
 **Infraestrutura & DevOps**
 - Docker Compose
-- GitHub Actions (em breve)
-- AWS (em breve)
+- GitHub Actions (planejado)
+- AWS (planejado)
 
 ## 🗂 Modelagem do banco
 
